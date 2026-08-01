@@ -1,0 +1,36 @@
+# Python Caches & Environments
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.env
+venv/
+env/
+ENV/
+
+# Jupyter Notebook Checkpoints
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+
+# IDEs & System Files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Excluir carpeta completa de documentos LaTeX
+documento/
+
+# Datasets pesados y grafos binarios (>100MB)
+datos/raw/*.binetflow
+datos/processed/*.pt
+!datos/raw/.gitkeep
+!datos/processed/.gitkeep
+
+# Excluir scripts auxiliares de edicion/generacion del informe LaTeX
+codigo/src/fix_*.py
+codigo/src/restructure_*.py
+codigo/src/add_*.py
+codigo/src/update_*.py
+codigo/src/build_*.py
+codigo/src/generate_annex_figures.py
